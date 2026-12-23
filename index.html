@@ -7,10 +7,38 @@
     <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <div class="div">
-        <li>привет</li>
-        <li>пока </li>
-        <li>привет</li>
+ <main class="calculator">
+    <div class="screen">
+      <div class="history" id="history"></div>
+      <div class="display" id="display">0</div>
     </div>
+
+    <div class="buttons" id="buttons">
+      <button data-action="clear" class="extra">C</button>
+      <button data-action="delete" class="extra" aria-label="Стереть">⌫</button>
+      <button data-action="percent" class="extra">%</button>
+      <button data-operator="/" class="operator">÷</button>
+
+      <button data-number="7">7</button>
+      <button data-number="8">8</button>
+      <button data-number="9">9</button>
+      <button data-operator="*" class="operator">×</button>
+
+      <button data-number="4">4</button>
+      <button data-number="5">5</button>
+      <button data-number="6">6</button>
+      <button data-operator="-" class="operator">−</button>
+
+      <button data-number="1">1</button>
+      <button data-number="2">2</button>
+      <button data-number="3">3</button>
+      <button data-operator="+" class="operator">+</button>
+
+      <button data-number="0" class="wide">0</button>
+      <button data-number=".">.</button>
+      <button data-action="equals" class="equals">=</button>
+    </div>
+  </main>
+  <script src="index.js"></script>
 </body>
 </html>

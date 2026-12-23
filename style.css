@@ -1,5 +1,100 @@
-.div li{
-    background-color: black;
-    color: pink;
-    font-size: 40px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: #dfe5e1;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 340px;
+  padding: 20px;
+  background: #1f2a27;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(31, 42, 39, 0.3);
+}
+
+/* Экран */
+.screen {
+  padding: 8px 8px 20px;
+  text-align: right;
+  color: #ffffff;
+}
+
+.history {
+  height: 24px;
+  font-size: 16px;
+  color: #9fb0aa;
+}
+
+.display {
+  height: 56px;
+  line-height: 56px;
+  font-size: 44px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Если число длинное, шрифт становится меньше */
+.display.small {
+  font-size: 26px;
+}
+
+/* Кнопки: сетка из 4 колонок */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 62px;
+  border: none;
+  border-radius: 16px;
+  background: #33413d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 24px;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+}
+
+button:hover {
+  filter: brightness(1.15);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.extra {
+  background: #53645f;
+}
+
+.operator {
+  background: #f2b632;
+  color: #1f2a27;
+}
+
+.equals {
+  background: #3fae7c;
+  color: #10201a;
 }
